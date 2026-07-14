@@ -3,13 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Work — placeholder page.">
-  <title>Work | Steph</title>
+  <meta name="description" content="Portfolio site for Steph — about, work, and contact.">
+  <title>Steph | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./css/styles.css">
 </head>
+<!--
+  Steph portfolio template (static GitHub Pages)
+  Search: EDIT HERE
+  Colors & type: css/styles.css
+-->
 <body>
 
   <a class="skip-link" href="#main">Skip to content</a>
@@ -17,12 +22,20 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="./index.html">Steph</a>
-      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span></span><span></span>
+      <button
+        class="menu-btn"
+        type="button"
+        aria-expanded="false"
+        aria-controls="nav"
+        aria-label="Open menu"
+      >
+        <span></span>
+        <span></span>
       </button>
       <nav id="nav" class="site-nav" aria-label="Main">
-        <a href="./index.html">Home</a>
-        <a href="./work.html" aria-current="page">Work</a>
+        <!-- EDIT HERE: replace filler labels / hrefs with real pages -->
+        <a href="./index.html" aria-current="page">Home</a>
+        <a href="./work.html">Work</a>
         <a href="./writing.html">Writing</a>
         <a href="./contact.html">Contact</a>
       </nav>
@@ -30,12 +43,35 @@
   </header>
 
   <main id="main">
-    <section class="title-section title-section--page" aria-labelledby="page-title">
+
+    <section class="title-section" aria-labelledby="site-title">
       <div class="wrap title-inner">
-        <h1 id="page-title" class="site-title">Work</h1>
-        <p class="title-lead">Filler page — replace with projects later.</p>
+        <p class="title-eyebrow">EDIT HERE · short role or field</p>
+        <h1 id="site-title" class="site-title">Steph</h1>
+        <p class="title-lead">
+          <!-- EDIT HERE -->
+          A short supporting line about what you do and what this site is for.
+        </p>
       </div>
     </section>
+
+    <section id="about" class="about-section" aria-labelledby="about-heading">
+      <div class="wrap about-inner">
+        <h2 id="about-heading">About me</h2>
+        <div class="about-copy">
+          <!-- EDIT HERE: replace with your about text -->
+          <p>
+            Introduce yourself in a few sentences: where you are now, what you
+            study or make, and what brings you here.
+          </p>
+          <p>
+            Add a second paragraph with background, interests, or what you want
+            visitors to know next. Keep it concrete and personal.
+          </p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
